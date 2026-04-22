@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrubGo Case Study — Yassine Ben Bari</title>
+  <meta name="description" content="Case study: Full mobile experience design for a food delivery app. Light & Dark Mode, end-to-end order journey, Figma prototypes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case.css">
+  <style>
+    :root { --case-accent: #E17055; --case-accent-2: #fab1a0; }
+  </style>
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">YB<span class="accent">.</span></a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact" class="nav__cta">Let's Talk</a></li>
+      </ul>
+      <div class="nav__right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="theme-toggle__sun" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="theme-toggle__moon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Let's Talk</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="case-hero">
+    <div class="section__container">
+      <a href="index.html#work" class="case-hero__back reveal-hero" style="--delay: 0.1s"><span>&larr;</span> Back to All Projects</a>
+
+      <div class="case-hero__tags reveal-hero" style="--delay: 0.2s">
+        <span class="case-tag">Mobile App</span>
+        <span class="case-tag">Food Delivery</span>
+        <span class="case-tag">UX Case Study</span>
+        <span class="case-tag">Light &amp; Dark</span>
+      </div>
+
+      <h1 class="case-hero__title reveal-hero" style="--delay: 0.3s">GrubGo<span class="dot">.</span></h1>
+
+      <p class="case-hero__subtitle reveal-hero" style="--delay: 0.45s">
+        Designing a delicious, friction-less food delivery mobile experience — from
+        discovery to doorstep — with a complete Light &amp; Dark mode treatment.
+      </p>
+
+      <div class="case-meta reveal-hero" style="--delay: 0.6s">
+        <div class="case-meta__item"><h4>Role</h4><p>Product Designer (UI/UX)</p></div>
+        <div class="case-meta__item"><h4>Duration</h4><p>2024</p></div>
+        <div class="case-meta__item"><h4>Type</h4><p>Personal UX Case Study</p></div>
+        <div class="case-meta__item"><h4>Deliverables</h4><p>30+ Screens, Prototype, Docs</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cover -->
+  <section class="case-cover">
+    <div class="section__container">
+      <div class="case-cover__image reveal">
+        <div class="case-cover__placeholder">
+          <span>GrubGo</span>
+          <small>Order food in a few taps &mdash; Light &amp; Dark Mode</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="case-highlights reveal">
+        <div class="case-highlight"><div class="case-highlight__number">30+</div><div class="case-highlight__label">Screens Designed</div></div>
+        <div class="case-highlight"><div class="case-highlight__number">5</div><div class="case-highlight__label">Core User Flows</div></div>
+        <div class="case-highlight"><div class="case-highlight__number">2</div><div class="case-highlight__label">Modes (Light &amp; Dark)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Context -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="case-grid case-grid--center">
+        <div class="reveal">
+          <div class="case-section__label">Context</div>
+          <h2 class="case-section__title">A delivery app that actually helps you decide</h2>
+          <p class="case-section__text">
+            Food delivery apps are crowded, noisy and hard to navigate when you're hungry.
+            GrubGo is a self-initiated UX case study that rethinks the order journey around
+            three moments that matter: <em>decide, order, track</em>.
+          </p>
+          <p class="case-section__text">
+            I led the full design — research, wireframes, high-fidelity UI in Light and Dark mode,
+            and an interactive Figma prototype that demonstrates the whole experience.
+          </p>
+        </div>
+        <div class="reveal">
+          <div class="case-token-card">
+            <h4>Scope</h4>
+            <ul>
+              <li>Discovery &amp; restaurant browsing</li>
+              <li>Menu, customization &amp; cart</li>
+              <li>Checkout, payment &amp; address</li>
+              <li>Order tracking &amp; receipts</li>
+              <li>Profile, addresses &amp; favorites</li>
+              <li>Light &amp; Dark mode variations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Process</div>
+        <h2 class="case-section__title">How it came together</h2>
+      </div>
+
+      <div class="case-process reveal">
+        <div class="case-step">
+          <div class="case-step__num">Step 01</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z"/></svg></div>
+          <div class="case-step__title">Research</div>
+          <div class="case-step__desc">Competitive audit of 6 delivery apps</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 02</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h18v4H3zM3 10h12v4H3zM3 17h18v4H3z"/></svg></div>
+          <div class="case-step__title">Flows</div>
+          <div class="case-step__desc">User journey mapping per persona</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 03</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
+          <div class="case-step__title">Wireframes</div>
+          <div class="case-step__desc">Grayscale layouts &amp; hierarchy</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 04</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18"/></svg></div>
+          <div class="case-step__title">UI</div>
+          <div class="case-step__desc">High-fi Light &amp; Dark mode</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 05</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+          <div class="case-step__title">Prototype</div>
+          <div class="case-step__desc">Clickable Figma demo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges / Solutions -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Challenges &amp; Solutions</div>
+        <h2 class="case-section__title">Turning chaos into cravings</h2>
+      </div>
+
+      <div class="case-cs-grid reveal">
+        <div class="case-cs-card case-cs-card--challenge">
+          <h4>Challenges</h4>
+          <ul>
+            <li>Overwhelming home screens with too much to choose from</li>
+            <li>Checkout flows with unexpected fees at the last step</li>
+            <li>Poor discoverability of promotions and new restaurants</li>
+            <li>Weak order tracking with unclear ETAs</li>
+            <li>No consistent Dark mode treatment</li>
+          </ul>
+        </div>
+        <div class="case-cs-card case-cs-card--solution">
+          <h4>Solutions</h4>
+          <ul>
+            <li>Curated rails: Near you, Fast delivery, Back to favorites</li>
+            <li>Transparent pricing with fees shown before checkout</li>
+            <li>Dedicated deals hub with clear rules and expiry</li>
+            <li>Live tracking with readable steps and ETA updates</li>
+            <li>Full Dark mode with dedicated color tokens</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">UI Design</div>
+        <h2 class="case-section__title">Key screens in Light &amp; Dark</h2>
+        <p class="case-section__text">
+          Every core screen was designed twice — once for Light mode warmth, once for
+          Dark mode contrast — without breaking hierarchy.
+        </p>
+      </div>
+
+      <div class="case-screens reveal">
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #fff7f3 0%, #ffd8c9 100%); color: #1a1a2e;"><span>Home</span><small>Light Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #1a120e 0%, #3a1f14 100%);"><span>Home</span><small>Dark Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #fff7f3 0%, #ffd8c9 100%); color: #1a1a2e;"><span>Restaurant</span><small>Light Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #1a120e 0%, #3a1f14 100%);"><span>Restaurant</span><small>Dark Mode</small></div></div>
+      </div>
+
+      <div class="case-screens reveal" style="margin-top: 20px;">
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #fff7f3 0%, #ffd8c9 100%); color: #1a1a2e;"><span>Cart</span><small>Light Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #1a120e 0%, #3a1f14 100%);"><span>Cart</span><small>Dark Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #fff7f3 0%, #ffd8c9 100%); color: #1a1a2e;"><span>Tracking</span><small>Light Mode</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #1a120e 0%, #3a1f14 100%);"><span>Tracking</span><small>Dark Mode</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tokens -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Design System</div>
+        <h2 class="case-section__title">A warm, appetizing visual language</h2>
+      </div>
+
+      <div class="case-tokens reveal">
+        <div class="case-token-card">
+          <h4>Color Palette</h4>
+          <div class="case-colors">
+            <div class="case-color" style="background: #E17055;" title="Primary"></div>
+            <div class="case-color" style="background: #fab1a0;" title="Primary Light"></div>
+            <div class="case-color" style="background: #ff6b6b;" title="Accent"></div>
+            <div class="case-color" style="background: #00B894;" title="Success"></div>
+            <div class="case-color" style="background: #fdcb6e;" title="Warm"></div>
+            <div class="case-color" style="background: #2d3436;" title="Ink"></div>
+            <div class="case-color" style="background: #636e72;" title="Gray"></div>
+            <div class="case-color" style="background: #fff7f3;" title="Surface"></div>
+          </div>
+        </div>
+        <div class="case-token-card">
+          <h4>Typography Scale</h4>
+          <div class="case-typo">
+            <div class="case-typo__sample"><span style="font-size: 1.5rem;">Display</span><span>Sora / 700 / 36px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 1.25rem;">Heading</span><span>Sora / 600 / 22px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 1rem;">Body</span><span>Inter / 400 / 16px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 0.8125rem;">Label</span><span>Inter / 600 / 13px</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before/After -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">UX Improvement</div>
+        <h2 class="case-section__title">Checkout, rethought</h2>
+      </div>
+
+      <div class="case-before-after reveal">
+        <div>
+          <div class="case-ba__label">Before</div>
+          <div class="case-ba__card">
+            <ul>
+              <li>Fees appeared only on the final step</li>
+              <li>Address selection buried in a modal</li>
+              <li>Promo code field easy to miss</li>
+              <li>No ETA shown before paying</li>
+              <li>Single shared CTA across steps</li>
+            </ul>
+          </div>
+        </div>
+        <div class="case-ba__arrow">&rarr;</div>
+        <div>
+          <div class="case-ba__label">After</div>
+          <div class="case-ba__card">
+            <ul>
+              <li>Full price breakdown visible at all times</li>
+              <li>Address selection at the top of the flow</li>
+              <li>Promo section expanded with suggestions</li>
+              <li>Live ETA alongside delivery option</li>
+              <li>Contextual CTAs per step with clear labels</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Results</div>
+        <h2 class="case-section__title">What I took away</h2>
+      </div>
+
+      <div class="case-outcomes reveal">
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F374;</div><div class="case-outcome__title">Full App</div><div class="case-outcome__desc">End-to-end journey from browse to tracking</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F319;</div><div class="case-outcome__title">Dual Themes</div><div class="case-outcome__desc">Carefully tuned Light &amp; Dark color systems</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F9ED;</div><div class="case-outcome__title">Clear UX</div><div class="case-outcome__desc">Decisions grounded in user pain points</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F4F1;</div><div class="case-outcome__title">Prototype</div><div class="case-outcome__desc">Clickable Figma demo of the full flow</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="case-cta">
+    <div class="section__container">
+      <div class="reveal">
+        <h2 class="case-cta__title">Have a mobile product to design<span class="dot">?</span></h2>
+        <p class="case-cta__text">Let's build a flow your users actually enjoy.</p>
+        <div class="case-cta__actions">
+          <a href="index.html#contact" class="btn btn--primary">Get In Touch</a>
+          <a href="index.html#work" class="btn btn--ghost">View More Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- More Projects -->
+  <section class="case-more">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-more__label">More Projects</div>
+        <h2 class="case-more__title">Explore other work<span class="accent">.</span></h2>
+      </div>
+
+      <div class="case-more__grid">
+        <a href="catchub.html" class="case-more__card reveal" style="--card-accent: #6C5CE7;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #6C5CE7 0%, #a29bfe 100%);">
+            <span>Catchub</span><small>SaaS Platform</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">SaaS</span><span class="case-more__tag">Product</span></div>
+            <h3 class="case-more__name">Catchub</h3>
+            <p class="case-more__desc">Multi-profile SaaS for Talents, Recruiters, Companies &amp; Freelancers.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a href="sparkchat.html" class="case-more__card reveal" style="--card-accent: #00B894;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #00B894 0%, #55efc4 100%);">
+            <span>SparkChats</span><small>AI Marketing Platform</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">AI</span><span class="case-more__tag">Mobile</span></div>
+            <h3 class="case-more__name">SparkChats</h3>
+            <p class="case-more__desc">AI-powered WhatsApp campaign automation, 40+ screens Light &amp; Dark.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a href="esthebeauty.html" class="case-more__card reveal" style="--card-accent: #C4A882;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #C4A882 0%, #e8d5b7 100%);">
+            <span>EstheBeauty</span><small>Clinic Website</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">Web</span><span class="case-more__tag">Responsive</span></div>
+            <h3 class="case-more__name">EstheBeauty Clinic</h3>
+            <p class="case-more__desc">UX/UI redesign for a high-end aesthetic clinic with optimized booking.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__copy">&copy; 2026 Yassine Ben Bari. All rights reserved.</span>
+      <span class="footer__tagline">Observe. Design. Impact.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

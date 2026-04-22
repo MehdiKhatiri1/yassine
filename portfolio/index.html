@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yassine Ben Bari — Product & UI/UX Designer</title>
+  <meta name="description" content="Product & UI/UX Designer specializing in SaaS platforms, mobile apps, and design systems. Based in Morocco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Grain Overlay -->
+  <div class="grain"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">YB<span class="accent">.</span></a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav__cta">Let's Talk</a></li>
+      </ul>
+      <div class="nav__right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="theme-toggle__sun" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="theme-toggle__moon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Let's Talk</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <div class="hero__badge reveal-hero" style="--delay: 0.1s">
+          <span class="status-dot"></span>
+          Available for new projects
+        </div>
+        <h1 class="hero__title reveal-hero" style="--delay: 0.2s">
+          Yassine Ben Bari<span class="accent">.</span>
+        </h1>
+        <p class="hero__subtitle reveal-hero" style="--delay: 0.35s">Product & UI/UX Designer</p>
+        <p class="hero__tagline reveal-hero" style="--delay: 0.45s">
+          <em>Observe</em> <span class="hero__sep">/</span>
+          <em>Design</em> <span class="hero__sep">/</span>
+          <em>Impact</em>
+        </p>
+        <p class="hero__description reveal-hero" style="--delay: 0.55s">
+          I specialize in optimizing products and designing clear, consistent,
+          and scalable interfaces — from SaaS platforms to mobile applications.
+        </p>
+        <div class="hero__actions reveal-hero" style="--delay: 0.65s">
+          <a href="#work" class="btn btn--primary">View My Work</a>
+          <a href="#" class="btn btn--ghost btn--download" download>
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download CV
+          </a>
+          <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero__image reveal-hero" style="--delay: 0.4s">
+        <div class="hero__image-wrapper">
+          <div class="hero__image-glow"></div>
+          <img src="6728453435.png" alt="Yassine Ben Bari — Product & UI/UX Designer" />
+        </div>
+        <div class="hero__image-ring"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>UX Research</span><span class="marquee__dot">&#9679;</span>
+      <span>Design Systems</span><span class="marquee__dot">&#9679;</span>
+      <span>SaaS Product Design</span><span class="marquee__dot">&#9679;</span>
+      <span>Wireframing</span><span class="marquee__dot">&#9679;</span>
+      <span>Prototyping</span><span class="marquee__dot">&#9679;</span>
+      <span>Mobile Apps</span><span class="marquee__dot">&#9679;</span>
+      <span>Conversion-Oriented UX</span><span class="marquee__dot">&#9679;</span>
+      <span>User Journeys</span><span class="marquee__dot">&#9679;</span>
+      <span>UX Research</span><span class="marquee__dot">&#9679;</span>
+      <span>Design Systems</span><span class="marquee__dot">&#9679;</span>
+      <span>SaaS Product Design</span><span class="marquee__dot">&#9679;</span>
+      <span>Wireframing</span><span class="marquee__dot">&#9679;</span>
+      <span>Prototyping</span><span class="marquee__dot">&#9679;</span>
+      <span>Mobile Apps</span><span class="marquee__dot">&#9679;</span>
+      <span>Conversion-Oriented UX</span><span class="marquee__dot">&#9679;</span>
+      <span>User Journeys</span><span class="marquee__dot">&#9679;</span>
+    </div>
+  </div>
+
+  <!-- Selected Work -->
+  <section class="work" id="work">
+    <div class="section__container">
+      <div class="section__header reveal">
+        <span class="section__label">01 / Selected Work</span>
+        <h2 class="section__title">Projects that<br>define my craft<span class="accent">.</span></h2>
+      </div>
+
+      <div class="projects">
+
+        <!-- Project 1: Catchub -->
+        <article class="project reveal" data-color="#6C5CE7">
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">SaaS Platform</span>
+              <span class="project__tag">Product Design</span>
+              <span class="project__year">2025 — 2026</span>
+            </div>
+            <h3 class="project__title">Catchub</h3>
+            <p class="project__description">
+              Designed a multi-profile SaaS platform serving Talents, Recruiters, Companies,
+              and Freelancers. Built a modular and scalable design system, structured complete
+              user journeys, and delivered marketing landing pages aligned with product positioning.
+            </p>
+            <ul class="project__highlights">
+              <li>4 distinct user profiles & onboarding flows</li>
+              <li>Modular design system in Figma</li>
+              <li>Marketing pages + product UI</li>
+            </ul>
+            <a href="catchub.html" class="project__link">
+              View Case Study <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="project__visual">
+            <div class="project__image-wrapper">
+              <div class="project__placeholder" style="background: linear-gradient(135deg, #6C5CE7 0%, #a29bfe 100%);">
+                <span>Catchub</span>
+                <small>SaaS Platform</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: SparkChats -->
+        <article class="project project--reverse reveal" data-color="#00B894">
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">Marketing Automation</span>
+              <span class="project__tag">AI Platform</span>
+              <span class="project__year">2025</span>
+            </div>
+            <h3 class="project__title">SparkChats</h3>
+            <p class="project__description">
+              Designed AI-powered campaign automation user flows for a WhatsApp marketing platform.
+              Simplified the experience for non-technical users while delivering 40+ mobile screens
+              from wireframes to high-fidelity UI in both Light and Dark modes.
+            </p>
+            <ul class="project__highlights">
+              <li>40+ screens (Wireframes to High-fidelity)</li>
+              <li>Light & Dark mode</li>
+              <li>Improved onboarding through UX iterations</li>
+            </ul>
+            <a href="sparkchat.html" class="project__link">
+              View Case Study <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="project__visual">
+            <div class="project__image-wrapper">
+              <div class="project__placeholder" style="background: linear-gradient(135deg, #00B894 0%, #55efc4 100%);">
+                <span>SparkChats</span>
+                <small>AI Marketing Platform</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: GrubGo -->
+        <article class="project reveal" data-color="#E17055">
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">Mobile App</span>
+              <span class="project__tag">Food Delivery</span>
+              <span class="project__year">2024</span>
+            </div>
+            <h3 class="project__title">GrubGo</h3>
+            <p class="project__description">
+              Full mobile experience design for a food delivery application. Structured the
+              entire order journey, created high-fidelity prototypes in Figma, and designed
+              both Light and Dark mode versions with detailed case study documentation.
+            </p>
+            <ul class="project__highlights">
+              <li>Full order journey (browse to delivery)</li>
+              <li>Light & Dark Mode</li>
+              <li>Detailed UX case study</li>
+            </ul>
+            <a href="grubgo.html" class="project__link">
+              View Case Study <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="project__visual">
+            <div class="project__image-wrapper">
+              <div class="project__placeholder" style="background: linear-gradient(135deg, #E17055 0%, #fab1a0 100%);">
+                <span>GrubGo</span>
+                <small>Mobile Delivery App</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: EstheBeauty -->
+        <article class="project project--reverse reveal" data-color="#C4A882">
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">Website Redesign</span>
+              <span class="project__tag">Responsive</span>
+              <span class="project__year">2024</span>
+            </div>
+            <h3 class="project__title">EstheBeauty Clinic</h3>
+            <p class="project__description">
+              UX/UI redesign for a high-end aesthetic clinic. Optimized the booking flow
+              and service presentation with a fully responsive design across Desktop,
+              Tablet, and Mobile breakpoints.
+            </p>
+            <ul class="project__highlights">
+              <li>Responsive (Desktop, Tablet, Mobile)</li>
+              <li>Booking flow optimization</li>
+              <li>Premium visual identity</li>
+            </ul>
+            <a href="esthebeauty.html" class="project__link">
+              View Case Study <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="project__visual">
+            <div class="project__image-wrapper">
+              <div class="project__placeholder" style="background: linear-gradient(135deg, #C4A882 0%, #e8d5b7 100%);">
+                <span>EstheBeauty</span>
+                <small>Clinic Website</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Doctor Booking -->
+        <article class="project reveal" data-color="#0984E3">
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">Mobile App</span>
+              <span class="project__tag">Healthcare</span>
+              <span class="project__year">2024</span>
+            </div>
+            <h3 class="project__title">Doctor Booking App</h3>
+            <p class="project__description">
+              Designed a comprehensive healthcare appointment booking application with
+              client overview, session management, exercise tracking, and body assessment
+              features. Focus on clarity and ease of use for patients.
+            </p>
+            <ul class="project__highlights">
+              <li>Session & exercise tracking</li>
+              <li>Body overview assessments</li>
+              <li>Clear patient-centered flows</li>
+            </ul>
+            <a href="doctor-booking.html" class="project__link">
+              View Case Study <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+          <div class="project__visual">
+            <div class="project__image-wrapper">
+              <div class="project__placeholder" style="background: linear-gradient(135deg, #0984E3 0%, #74b9ff 100%);">
+                <span>Doctor Booking</span>
+                <small>Healthcare App</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section__container">
+      <div class="section__header reveal">
+        <span class="section__label">02 / About</span>
+        <h2 class="section__title">Designing with<br>purpose & precision<span class="accent">.</span></h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p class="about__intro">
+            I'm a product-oriented UI/UX Designer with a strong focus on building
+            interfaces that are not only visually refined but functionally scalable.
+          </p>
+          <p>
+            With expertise in Figma, structured design systems, and a solid understanding
+            of business goals and technical constraints, I bridge the gap between design
+            vision and development reality. My approach is rooted in user research, iterative
+            improvement, and delivering implementation-ready assets.
+          </p>
+          <p>
+            I thrive in product environments where I can contribute to both the strategic
+            structuring and the hands-on design of digital experiences.
+          </p>
+        </div>
+
+        <div class="about__stats reveal">
+          <div class="stat">
+            <span class="stat__number" data-count="3">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Years in Design</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="6">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Projects Delivered</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="100">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Screens Designed</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="2">0</span>
+            <span class="stat__label">Google Certificates</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="skills reveal">
+        <h3 class="skills__title">Core Skills</h3>
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/></svg>
+            </div>
+            <h4>UX Research & User Journeys</h4>
+            <p>Personas, interviews, user testing, and mapping complete user flows</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h4>Wireframing & Prototyping</h4>
+            <p>Low to high-fidelity prototypes with interactive flows in Figma</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h4>Design Systems & Components</h4>
+            <p>Modular, scalable systems with tokens, variants, and documentation</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h4>Conversion-Oriented UX</h4>
+            <p>Optimizing funnels, onboarding flows, and user engagement patterns</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h4>SaaS Product Design</h4>
+            <p>Complex platforms with multi-role interfaces and scalable architecture</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h4>User Feedback Integration</h4>
+            <p>Iterative improvement cycles driven by real user insights and data</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="tools reveal">
+        <h3 class="tools__title">Design Tools</h3>
+        <div class="tools__grid">
+          <div class="tool" data-tooltip="Figma">
+            <div class="tool__icon">
+              <svg width="32" height="32" viewBox="0 0 38 57" fill="none"><path d="M19 28.5a9.5 9.5 0 1119 0 9.5 9.5 0 01-19 0z" fill="#1ABCFE"/><path d="M0 47.5A9.5 9.5 0 019.5 38H19v9.5a9.5 9.5 0 01-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 000-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 009.5 19H19V0H9.5A9.5 9.5 0 000 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 009.5 38H19V19H9.5A9.5 9.5 0 000 28.5z" fill="#A259FF"/></svg>
+            </div>
+            <span>Figma</span>
+          </div>
+          <div class="tool" data-tooltip="Photoshop">
+            <div class="tool__icon tool__icon--ps">Ps</div>
+            <span>Photoshop</span>
+          </div>
+          <div class="tool" data-tooltip="Illustrator">
+            <div class="tool__icon tool__icon--ai">Ai</div>
+            <span>Illustrator</span>
+          </div>
+          <div class="tool" data-tooltip="InDesign">
+            <div class="tool__icon tool__icon--id">Id</div>
+            <span>InDesign</span>
+          </div>
+          <div class="tool" data-tooltip="Adobe XD">
+            <div class="tool__icon tool__icon--xd">Xd</div>
+            <span>Adobe XD</span>
+          </div>
+          <div class="tool" data-tooltip="Premiere Pro">
+            <div class="tool__icon tool__icon--pr">Pr</div>
+            <span>Premiere</span>
+          </div>
+          <div class="tool" data-tooltip="After Effects">
+            <div class="tool__icon tool__icon--ae">Ae</div>
+            <span>After Effects</span>
+          </div>
+          <div class="tool" data-tooltip="HTML/CSS">
+            <div class="tool__icon tool__icon--code">&lt;/&gt;</div>
+            <span>HTML/CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marketing & Analytics Tools -->
+      <div class="tools reveal">
+        <h3 class="tools__title">Marketing & Analytics</h3>
+        <div class="tools__grid">
+          <div class="tool" data-tooltip="Hotjar">
+            <div class="tool__icon tool__icon--hotjar">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.5 2 6 5 6 8.5c0 2.5 1.5 5 3.5 6.5-.5 1-1.5 2.5-1.5 4 0 2 1.5 3 3 3h2c1.5 0 3-1 3-3 0-1.5-1-3-1.5-4 2-1.5 3.5-4 3.5-6.5C18 5 15.5 2 12 2z" fill="#FF3C00"/></svg>
+            </div>
+            <span>Hotjar</span>
+          </div>
+          <div class="tool" data-tooltip="Google Analytics">
+            <div class="tool__icon tool__icon--ga">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20 4h-3v16h3a1 1 0 001-1V5a1 1 0 00-1-1z" fill="#F9AB00"/><path d="M13.5 10H10.5v10h3a1 1 0 001-1V11a1 1 0 00-1-1z" fill="#E37400"/><circle cx="7" cy="19" r="2.5" fill="#E37400"/></svg>
+            </div>
+            <span>Google Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience" id="experience">
+    <div class="section__container">
+      <div class="section__header reveal">
+        <span class="section__label">03 / Experience</span>
+        <h2 class="section__title">Where I've<br>made an impact<span class="accent">.</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Product Designer</h3>
+                <span class="timeline__company">Catchub &mdash; SaaS Platform</span>
+              </div>
+              <span class="timeline__date">Jul 2025 &mdash; Feb 2026</span>
+            </div>
+            <ul class="timeline__details">
+              <li>Designed a multi-profile SaaS platform (Talent, Recruiter, Company, Freelancer)</li>
+              <li>Structured complete user journeys and onboarding flows</li>
+              <li>Built a modular and scalable design system in Figma</li>
+              <li>Designed marketing landing pages aligned with product positioning</li>
+              <li>Collaborated with technical teams to ensure optimized delivery</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Product Design &mdash; Marketing Automation</h3>
+                <span class="timeline__company">SparkChats</span>
+              </div>
+              <span class="timeline__date">Mar 2025 &mdash; May 2025</span>
+            </div>
+            <ul class="timeline__details">
+              <li>Designed AI campaign automation user flows</li>
+              <li>Simplified the experience for non-technical users</li>
+              <li>Designed 40+ mobile screens (Wireframes to High-fidelity, Light/Dark Mode)</li>
+              <li>Improved onboarding through UX iterations</li>
+              <li>Delivered structured, development-ready design assets</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Graphic Designer</h3>
+                <span class="timeline__company">FadwartMedia Company</span>
+              </div>
+              <span class="timeline__date">Dec 2022 &mdash; Jun 2023</span>
+            </div>
+            <ul class="timeline__details">
+              <li>Created original visuals and audiovisual graphic projects</li>
+              <li>Strengthened design and editing skills focused on visual communication</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Certifications -->
+      <div class="education reveal">
+        <h3 class="education__title">Education & Certifications</h3>
+        <div class="education__grid">
+          <div class="education__card">
+            <div class="education__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+            <h4>UI/UX Designer</h4>
+            <p>Cite des metiers et competences, Rabat</p>
+            <span>Jun 2023 &mdash; Jul 2025</span>
+          </div>
+          <div class="education__card">
+            <div class="education__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 14l9-5-9-5-9 5 9 5z" stroke="currentColor" stroke-width="2"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h4>Google UX Design Professional Certificate</h4>
+            <p>Coursera / Google</p>
+            <span>May 2024 &mdash; Aug 2024</span>
+          </div>
+          <div class="education__card">
+            <div class="education__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 14l9-5-9-5-9 5 9 5z" stroke="currentColor" stroke-width="2"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h4>Google Digital Marketing & E-commerce</h4>
+            <p>Coursera / Google</p>
+            <span>Aug 2024 &mdash; Mar 2025</span>
+          </div>
+          <div class="education__card">
+            <div class="education__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+            <h4>Infographie et Montage Video</h4>
+            <p>Centre Atlantique Formation, Marrakech</p>
+            <span>Oct 2022 &mdash; Apr 2023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 04: Contact -->
+  <section class="contact" id="contact">
+    <div class="section__container">
+      <div class="contact__inner reveal">
+        <span class="section__label">04 / Contact</span>
+        <h2 class="contact__title">
+          Let's build something<br>great together<span class="accent">.</span>
+        </h2>
+        <p class="contact__text">
+          I'm currently open to new opportunities where I can contribute to product
+          structuring and performance improvement. Let's connect.
+        </p>
+        <div class="contact__links">
+          <a href="mailto:yassinbenbari62@gmail.com" class="contact__link">
+            <span class="contact__link-label">Email</span>
+            <span class="contact__link-value">yassinbenbari62@gmail.com</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+          <a href="tel:+212705156015" class="contact__link">
+            <span class="contact__link-label">Phone</span>
+            <span class="contact__link-value">+212 7 05 15 60 15</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/yassine-ben-bari" target="_blank" rel="noopener" class="contact__link">
+            <span class="contact__link-label">LinkedIn</span>
+            <span class="contact__link-value">Yassine Ben Bari</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+          <a href="#" class="contact__link">
+            <span class="contact__link-label">Behance</span>
+            <span class="contact__link-value">Portfolio</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 05: Social Proof / Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="section__container">
+      <div class="section__header reveal">
+        <span class="section__label">05 / Social Proof</span>
+        <h2 class="section__title">What people say<br>about working with me<span class="accent">.</span></h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <!-- Testimonial 1: Abdelhamid Chaouch (Client Review) -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__header">
+            <div class="testimonial-card__avatar">
+              <span>AC</span>
+            </div>
+            <div class="testimonial-card__info">
+              <h4>Abdelhamid Chaouch</h4>
+              <span class="testimonial-card__role">Client</span>
+            </div>
+            <div class="testimonial-card__rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-num">5.0</span>
+            </div>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            &ldquo;Yassine est tres reactif et professionnel. Je recommande a 100% !&rdquo;
+          </blockquote>
+          <span class="testimonial-card__date">January 18, 2026</span>
+        </div>
+
+        <!-- Testimonial 2: Mehdi Khatiri (LinkedIn Recommendation) -->
+        <div class="testimonial-card testimonial-card--featured reveal">
+          <div class="testimonial-card__header">
+            <div class="testimonial-card__avatar testimonial-card__avatar--purple">
+              <span>MK</span>
+            </div>
+            <div class="testimonial-card__info">
+              <h4>Mehdi Khatiri</h4>
+              <span class="testimonial-card__role">UI/UX Designer &amp; Product Designer</span>
+            </div>
+            <div class="testimonial-card__source">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            &ldquo;What sets Yassine apart is his ability to go beyond aesthetics &mdash; he thinks about user flows,
+            business goals, and conversion. His Figma skills are excellent: component libraries, design systems,
+            auto-layout, interactive prototypes. He brings structure, professionalism, and genuine care for the outcome.&rdquo;
+          </blockquote>
+          <span class="testimonial-card__date">April 10, 2026 &mdash; LinkedIn Recommendation</span>
+        </div>
+
+        <!-- Testimonial 3: SparkChats Recommendation Letter -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__header">
+            <div class="testimonial-card__avatar testimonial-card__avatar--blue">
+              <span>KL</span>
+            </div>
+            <div class="testimonial-card__info">
+              <h4>Karima Labouiti</h4>
+              <span class="testimonial-card__role">HR Manager &mdash; SparkChats / Aitela Branding</span>
+            </div>
+            <div class="testimonial-card__source">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            </div>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            &ldquo;He demonstrated seriousness, creativity, and great team spirit. He designed the user interface
+            of a mobile application with professionalism and attention to detail. I recommend Yassine for any
+            future opportunity in UI/UX design.&rdquo;
+          </blockquote>
+          <span class="testimonial-card__date">May 7, 2025 &mdash; Official Recommendation Letter</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 06: Design Network -->
+  <section class="network" id="network">
+    <div class="section__container">
+      <div class="section__header reveal">
+        <span class="section__label">06 / Design Network</span>
+        <h2 class="section__title">Talented designers<br>I work alongside<span class="accent">.</span></h2>
+        <p class="section__subtitle">Fellow product designers and UX specialists from the Moroccan design community.</p>
+      </div>
+
+      <div class="network__grid">
+
+        <!-- Person 1: Mehdi El Khatiri -->
+        <div class="network-card reveal">
+          <div class="network-card__image">
+            <div class="network-card__placeholder" style="background: linear-gradient(135deg, #6C5CE7, #a29bfe); position: absolute; inset: 0;">MK</div>
+            <img src="network/mehdi-khatiri.jpg" alt="Mehdi El Khatiri" class="network-card__photo" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <h4 class="network-card__name">Mehdi El Khatiri</h4>
+          <span class="network-card__role">UI/UX Designer &amp; Product Designer</span>
+          <p class="network-card__bio">Specialized in SaaS dashboards, landing pages, and web applications. Expert in Figma design systems and component architecture.</p>
+          <a href="https://www.linkedin.com/in/mehdielkhatiri/" target="_blank" rel="noopener" class="network-card__link">
+            View Profile <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Person 2: Moussa Abourahim -->
+        <div class="network-card reveal">
+          <div class="network-card__image">
+            <div class="network-card__placeholder" style="background: linear-gradient(135deg, #00B894, #55efc4); position: absolute; inset: 0;">MA</div>
+            <img src="network/moussa-abourahim.jpg" alt="Moussa Abourahim" class="network-card__photo" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <h4 class="network-card__name">Moussa Abourahim</h4>
+          <span class="network-card__role">UI/UX Designer</span>
+          <p class="network-card__bio">Focused on user-centered design and creating intuitive digital experiences. Skilled in wireframing, prototyping, and visual design.</p>
+          <a href="https://www.linkedin.com/in/moussa-abourahim-9296812a0/" target="_blank" rel="noopener" class="network-card__link">
+            View Profile <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Person 3: Tarik Hamza -->
+        <div class="network-card reveal">
+          <div class="network-card__image">
+            <div class="network-card__placeholder" style="background: linear-gradient(135deg, #E17055, #fab1a0); position: absolute; inset: 0;">TH</div>
+            <img src="network/tarik-hamza.jpg" alt="Tarik Hamza" class="network-card__photo" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <h4 class="network-card__name">Tarik Hamza</h4>
+          <span class="network-card__role">UI/UX Designer</span>
+          <p class="network-card__bio">Passionate about product thinking and interaction design. Combines creative vision with structured methodology for impactful results.</p>
+          <a href="https://www.linkedin.com/in/tarik-hamza-737000227/" target="_blank" rel="noopener" class="network-card__link">
+            View Profile <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Person 4: Ismail Kabsoune -->
+        <div class="network-card reveal">
+          <div class="network-card__image">
+            <div class="network-card__placeholder" style="background: linear-gradient(135deg, #0984E3, #74b9ff); position: absolute; inset: 0;">IK</div>
+            <img src="network/ismail-kabsoune.jpg" alt="Ismail Kabsoune" class="network-card__photo" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <h4 class="network-card__name">Ismail Kabsoune</h4>
+          <span class="network-card__role">UI/UX Designer</span>
+          <p class="network-card__bio">Dedicated to crafting meaningful user interfaces with a focus on accessibility, clean visual design, and seamless user experiences.</p>
+          <a href="https://www.linkedin.com/in/ismail-kabsoune-801448232/" target="_blank" rel="noopener" class="network-card__link">
+            View Profile <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__copy">&copy; 2026 Yassine Ben Bari. All rights reserved.</span>
+      <span class="footer__tagline">Observe. Design. Impact.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

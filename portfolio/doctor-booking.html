@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Booking App Case Study — Yassine Ben Bari</title>
+  <meta name="description" content="Case study: A healthcare appointment booking mobile app with client overview, session management, exercise tracking, and body assessment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case.css">
+  <style>
+    :root { --case-accent: #0984E3; --case-accent-2: #74b9ff; }
+  </style>
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">YB<span class="accent">.</span></a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact" class="nav__cta">Let's Talk</a></li>
+      </ul>
+      <div class="nav__right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="theme-toggle__sun" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="theme-toggle__moon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Let's Talk</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="case-hero">
+    <div class="section__container">
+      <a href="index.html#work" class="case-hero__back reveal-hero" style="--delay: 0.1s"><span>&larr;</span> Back to All Projects</a>
+
+      <div class="case-hero__tags reveal-hero" style="--delay: 0.2s">
+        <span class="case-tag">Mobile App</span>
+        <span class="case-tag">Healthcare</span>
+        <span class="case-tag">Booking</span>
+        <span class="case-tag">Therapy Sessions</span>
+      </div>
+
+      <h1 class="case-hero__title reveal-hero" style="--delay: 0.3s">Doctor Booking App<span class="dot">.</span></h1>
+
+      <p class="case-hero__subtitle reveal-hero" style="--delay: 0.45s">
+        A calm, clear healthcare booking experience — session management, exercise tracking,
+        and body overview assessments designed around patients and practitioners.
+      </p>
+
+      <div class="case-meta reveal-hero" style="--delay: 0.6s">
+        <div class="case-meta__item"><h4>Role</h4><p>Product Designer (UI/UX)</p></div>
+        <div class="case-meta__item"><h4>Duration</h4><p>2024</p></div>
+        <div class="case-meta__item"><h4>Domain</h4><p>Healthcare &amp; Physiotherapy</p></div>
+        <div class="case-meta__item"><h4>Deliverables</h4><p>35+ Screens, Flows, Prototype</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cover -->
+  <section class="case-cover">
+    <div class="section__container">
+      <div class="case-cover__image reveal">
+        <div class="case-cover__placeholder">
+          <span>Doctor Booking</span>
+          <small>Appointments, sessions &amp; body overview in one mobile app</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="case-highlights reveal">
+        <div class="case-highlight"><div class="case-highlight__number">35+</div><div class="case-highlight__label">Screens Designed</div></div>
+        <div class="case-highlight"><div class="case-highlight__number">3</div><div class="case-highlight__label">Core Modules</div></div>
+        <div class="case-highlight"><div class="case-highlight__number">2</div><div class="case-highlight__label">Sides (Patient &amp; Pro)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Context -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="case-grid case-grid--center">
+        <div class="reveal">
+          <div class="case-section__label">Context</div>
+          <h2 class="case-section__title">Healthcare, made less stressful</h2>
+          <p class="case-section__text">
+            This mobile app helps patients book, prepare and follow-up on therapy sessions
+            with their doctor or physiotherapist. It brings together appointments, session
+            notes, home exercises and a simple body-overview assessment.
+          </p>
+          <p class="case-section__text">
+            The design had to feel calm, trustworthy and accessible — patients are often
+            stressed, time-limited, or not digitally native.
+          </p>
+        </div>
+        <div class="reveal">
+          <div class="case-token-card">
+            <h4>Scope</h4>
+            <ul>
+              <li>Booking flow &amp; availability</li>
+              <li>Session detail &amp; history</li>
+              <li>Exercise library &amp; tracking</li>
+              <li>Body overview &amp; pain map</li>
+              <li>Patient profile &amp; documents</li>
+              <li>Accessible color &amp; typography</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Process</div>
+        <h2 class="case-section__title">Designed around real patient moments</h2>
+      </div>
+
+      <div class="case-process reveal">
+        <div class="case-step">
+          <div class="case-step__num">Step 01</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+          <div class="case-step__title">Interviews</div>
+          <div class="case-step__desc">Patients &amp; physiotherapists</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 02</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <div class="case-step__title">Journey</div>
+          <div class="case-step__desc">Pre-session to follow-up mapping</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 03</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg></div>
+          <div class="case-step__title">Wireframes</div>
+          <div class="case-step__desc">Low-fi flows &amp; validation</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 04</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+          <div class="case-step__title">UI</div>
+          <div class="case-step__desc">Calm, accessible high-fi screens</div>
+        </div>
+        <div class="case-step">
+          <div class="case-step__num">Step 05</div>
+          <div class="case-step__icon"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></div>
+          <div class="case-step__title">Testing</div>
+          <div class="case-step__desc">Patient testing on prototype</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges / Solutions -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Challenges &amp; Solutions</div>
+        <h2 class="case-section__title">Clarity where it matters most</h2>
+      </div>
+
+      <div class="case-cs-grid reveal">
+        <div class="case-cs-card case-cs-card--challenge">
+          <h4>Challenges</h4>
+          <ul>
+            <li>Medical vocabulary intimidating to patients</li>
+            <li>Slot pickers cramped on small screens</li>
+            <li>Exercises hard to follow without visuals</li>
+            <li>Body overview needed to be intuitive, not clinical</li>
+            <li>Many notifications risked creating anxiety</li>
+          </ul>
+        </div>
+        <div class="case-cs-card case-cs-card--solution">
+          <h4>Solutions</h4>
+          <ul>
+            <li>Plain-language labels with doctor tooltips</li>
+            <li>Day-first availability with large tappable slots</li>
+            <li>Exercises with illustrations, timers &amp; check-in</li>
+            <li>Simple front/back body map with tap-to-mark pain</li>
+            <li>Grouped, silent-by-default notifications with presets</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">UI Design</div>
+        <h2 class="case-section__title">Key patient-facing screens</h2>
+        <p class="case-section__text">
+          A selection of the screens that anchor the experience — from booking to tracking.
+        </p>
+      </div>
+
+      <div class="case-screens reveal">
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #0984E3 0%, #0767b3 100%);"><span>Home</span><small>Next session</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #74b9ff 0%, #0984E3 100%);"><span>Booking</span><small>Slot picker</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #0984E3 0%, #0a3d7a 100%);"><span>Session Detail</span><small>Notes &amp; exercises</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #74b9ff 0%, #3d8fd1 100%);"><span>Body Overview</span><small>Pain map</small></div></div>
+      </div>
+
+      <div class="case-screens reveal" style="margin-top: 20px;">
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #0984E3 0%, #0767b3 100%);"><span>Exercise</span><small>Step-by-step</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #74b9ff 0%, #0984E3 100%);"><span>History</span><small>Past sessions</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #0984E3 0%, #0a3d7a 100%);"><span>Documents</span><small>Prescriptions</small></div></div>
+        <div class="case-screen"><div class="case-screen__placeholder" style="background: linear-gradient(180deg, #74b9ff 0%, #3d8fd1 100%);"><span>Profile</span><small>Preferences</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tokens -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Design System</div>
+        <h2 class="case-section__title">Clean, calm, accessible</h2>
+        <p class="case-section__text">
+          A restrained palette with accessible contrast and generous type, so the app
+          stays readable in clinical lighting and at arm's length.
+        </p>
+      </div>
+
+      <div class="case-tokens reveal">
+        <div class="case-token-card">
+          <h4>Color Palette</h4>
+          <div class="case-colors">
+            <div class="case-color" style="background: #0984E3;" title="Primary"></div>
+            <div class="case-color" style="background: #74b9ff;" title="Primary Light"></div>
+            <div class="case-color" style="background: #00B894;" title="Success"></div>
+            <div class="case-color" style="background: #E17055;" title="Alert"></div>
+            <div class="case-color" style="background: #2d3436;" title="Ink"></div>
+            <div class="case-color" style="background: #636e72;" title="Gray"></div>
+            <div class="case-color" style="background: #dfe6e9;" title="Surface"></div>
+            <div class="case-color" style="background: #f5f9ff;" title="Background"></div>
+          </div>
+        </div>
+        <div class="case-token-card">
+          <h4>Typography Scale</h4>
+          <div class="case-typo">
+            <div class="case-typo__sample"><span style="font-size: 1.5rem;">Display</span><span>Sora / 700 / 32px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 1.25rem;">Heading</span><span>Sora / 600 / 22px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 1.0625rem;">Body</span><span>Inter / 400 / 17px</span></div>
+            <div class="case-typo__sample"><span style="font-size: 0.875rem;">Caption</span><span>Inter / 500 / 14px</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before/After -->
+  <section class="case-section">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">UX Impact</div>
+        <h2 class="case-section__title">Making home-care actually happen</h2>
+      </div>
+
+      <div class="case-before-after reveal">
+        <div>
+          <div class="case-ba__label">Before</div>
+          <div class="case-ba__card">
+            <ul>
+              <li>Paper exercise sheets forgotten at home</li>
+              <li>No reminders between sessions</li>
+              <li>Pain was described verbally only</li>
+              <li>Booking happened at the desk</li>
+              <li>Documents scattered across emails</li>
+            </ul>
+          </div>
+        </div>
+        <div class="case-ba__arrow">&rarr;</div>
+        <div>
+          <div class="case-ba__label">After</div>
+          <div class="case-ba__card">
+            <ul>
+              <li>Interactive exercises with timers &amp; check-ins</li>
+              <li>Gentle reminders &amp; streak-free encouragement</li>
+              <li>Tap-to-mark body map with pain levels</li>
+              <li>Online booking with real-time availability</li>
+              <li>Documents stored inside each session</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes -->
+  <section class="case-section case-section--alt">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-section__label">Results</div>
+        <h2 class="case-section__title">Outcomes &amp; Impact</h2>
+      </div>
+
+      <div class="case-outcomes reveal">
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1FA7A;</div><div class="case-outcome__title">Patient-centered</div><div class="case-outcome__desc">Language and flows tested with real patients</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F4C5;</div><div class="case-outcome__title">Online Booking</div><div class="case-outcome__desc">Calm, accessible scheduling replacing paper slots</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F9CD;</div><div class="case-outcome__title">Body Overview</div><div class="case-outcome__desc">Visual pain mapping that anyone can use</div></div>
+        <div class="case-outcome"><div class="case-outcome__icon">&#x1F3C3;</div><div class="case-outcome__title">Home Exercises</div><div class="case-outcome__desc">Guided, timed workouts with session tie-in</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="case-cta">
+    <div class="section__container">
+      <div class="reveal">
+        <h2 class="case-cta__title">Designing a healthcare product<span class="dot">?</span></h2>
+        <p class="case-cta__text">Let's bring clarity and calm to something people really need.</p>
+        <div class="case-cta__actions">
+          <a href="index.html#contact" class="btn btn--primary">Get In Touch</a>
+          <a href="index.html#work" class="btn btn--ghost">View More Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- More Projects -->
+  <section class="case-more">
+    <div class="section__container">
+      <div class="reveal">
+        <div class="case-more__label">More Projects</div>
+        <h2 class="case-more__title">Explore other work<span class="accent">.</span></h2>
+      </div>
+
+      <div class="case-more__grid">
+        <a href="catchub.html" class="case-more__card reveal" style="--card-accent: #6C5CE7;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #6C5CE7 0%, #a29bfe 100%);">
+            <span>Catchub</span><small>SaaS Platform</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">SaaS</span><span class="case-more__tag">Product</span></div>
+            <h3 class="case-more__name">Catchub</h3>
+            <p class="case-more__desc">Multi-profile SaaS for Talents, Recruiters, Companies &amp; Freelancers.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a href="sparkchat.html" class="case-more__card reveal" style="--card-accent: #00B894;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #00B894 0%, #55efc4 100%);">
+            <span>SparkChats</span><small>AI Marketing Platform</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">AI</span><span class="case-more__tag">Mobile</span></div>
+            <h3 class="case-more__name">SparkChats</h3>
+            <p class="case-more__desc">AI-powered WhatsApp campaign automation, 40+ screens Light &amp; Dark.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a href="grubgo.html" class="case-more__card reveal" style="--card-accent: #E17055;">
+          <div class="case-more__thumb" style="background: linear-gradient(135deg, #E17055 0%, #fab1a0 100%);">
+            <span>GrubGo</span><small>Mobile Delivery App</small>
+          </div>
+          <div class="case-more__body">
+            <div class="case-more__tags"><span class="case-more__tag">Mobile</span><span class="case-more__tag">Food</span></div>
+            <h3 class="case-more__name">GrubGo</h3>
+            <p class="case-more__desc">Food delivery app with Light &amp; Dark Mode and a detailed UX case study.</p>
+            <span class="case-more__link">View Project <span class="arrow">&rarr;</span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__copy">&copy; 2026 Yassine Ben Bari. All rights reserved.</span>
+      <span class="footer__tagline">Observe. Design. Impact.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
